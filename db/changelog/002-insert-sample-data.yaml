@@ -1,0 +1,14 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002
+      author: santhos
+      changes:
+        - insert:
+            tableName: notes
+            columns:
+              - column:
+                  name: title
+                  value: "Welcome"
+              - column:
+                  name: content
+                  value: "This is a sample note created by Liquibase migration."
